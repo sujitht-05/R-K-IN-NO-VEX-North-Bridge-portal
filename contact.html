@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Northbridge Digital</title>
+  <meta name="description" content="Start a conversation with Northbridge Digital's engineering and strategy partners in Chicago, Toronto, or London.">
+  <meta name="theme-color" content="#0b192c">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Northbridge Digital Home">
+        <svg class="brand__mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#0B192C"/>
+          <path d="M9 26V10H13.6L22.4 20.6V10H27V26H22.4L13.6 15.4V26H9Z" fill="#FFFFFF"/>
+          <rect x="9" y="27.5" width="18" height="2.5" rx="1.25" fill="#F0A15E"/>
+        </svg>
+        <span class="brand__name">
+          <span>Northbridge</span>
+          <span class="brand__sub">Digital Systems</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <ul class="desktop-nav__list">
+          <li><a class="desktop-nav__link" href="index.html">Home</a></li>
+          <li><a class="desktop-nav__link" href="about.html">About</a></li>
+          <li><a class="desktop-nav__link" href="services.html">Services</a></li>
+          <li><a class="desktop-nav__link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="desktop-nav__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="contact.html">Start a project</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="nav-drawer" aria-label="Open navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="nav-drawer__header">
+      <span class="brand">
+        <svg class="brand__mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#0B192C"/>
+          <path d="M9 26V10H13.6L22.4 20.6V10H27V26H22.4L13.6 15.4V26H9Z" fill="#FFFFFF"/>
+          <rect x="9" y="27.5" width="18" height="2.5" rx="1.25" fill="#F0A15E"/>
+        </svg>
+        <span class="brand__name">
+          <span>Northbridge</span>
+          <span class="brand__sub">Digital Systems</span>
+        </span>
+      </span>
+      <button type="button" class="nav-drawer__close" data-drawer-close aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="nav-drawer__body" aria-label="Drawer links">
+      <ul class="nav-drawer__list">
+        <li><a class="nav-drawer__link" href="index.html">Home</a></li>
+        <li><a class="nav-drawer__link" href="about.html">About</a></li>
+        <li><a class="nav-drawer__link" href="services.html">Services</a></li>
+        <li><a class="nav-drawer__link" href="portfolio.html">Portfolio</a></li>
+        <li><a class="nav-drawer__link" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-drawer__footer">
+      <a class="btn btn--primary" href="contact.html">Start a project</a>
+      <p class="nav-drawer__meta">Chicago &middot; Toronto &middot; London<br>hello@northbridgedigital.example</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-hero page-hero--dark" aria-labelledby="contact-heading">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol class="breadcrumbs__list">
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Contact</li>
+          </ol>
+        </nav>
+        <div class="page-hero__content">
+          <span class="eyebrow">Get in Touch</span>
+          <h1 id="contact-heading">Start a conversation with our advisory desk.</h1>
+          <p class="lead">Tell us about your platform goals, timeline, or accessibility audit needs. A principal partner responds within one business day.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-section-heading">
+      <div class="container contact-layout">
+        <div class="form-card">
+          <div class="stack-sm" style="margin-bottom: var(--space-6);">
+            <h2 id="form-section-heading" style="font-size: var(--text-2xl);">Project inquiry form</h2>
+            <p class="field__hint">Fields marked with <span class="field__required" aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required.</p>
+          </div>
+
+          <!-- Accessible Error Summary -->
+          <div id="form-error-summary" class="form-alert form-alert--error" role="alert" tabindex="-1" hidden>
+            <h3 class="form-alert__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="12" y1="8" x2="12" y2="12"/>
+                <line x1="12" y1="16" x2="12.01" y2="16"/>
+              </svg>
+              <span>Please fix the following before submitting:</span>
+            </h3>
+            <ul id="form-error-list" class="form-alert__list"></ul>
+          </div>
+
+          <!-- Accessible Success Banner -->
+          <div id="form-success-banner" class="form-alert form-alert--success" role="status" aria-live="polite" tabindex="-1" hidden>
+            <h3 class="form-alert__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              <span>Inquiry received</span>
+            </h3>
+            <p data-success-detail style="font-size: var(--text-sm); margin: 0;">Thank you. Your inquiry has been recorded.</p>
+          </div>
+
+          <form id="contact-form" class="form-grid" novalidate>
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label class="field__label" for="contact-name">
+                  Full name <span class="field__required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="contact-name"
+                  name="fullName"
+                  type="text"
+                  class="field__control"
+                  autocomplete="name"
+                  aria-required="true"
+                  aria-describedby="contact-name-error">
+                <p id="contact-name-error" class="field__error" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="contact-email">
+                  Work email <span class="field__required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  class="field__control"
+                  autocomplete="email"
+                  placeholder="name@company.com"
+                  aria-required="true"
+                  aria-describedby="contact-email-error">
+                <p id="contact-email-error" class="field__error" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label class="field__label" for="contact-company">Company / Organization</label>
+                <input
+                  id="contact-company"
+                  name="company"
+                  type="text"
+                  class="field__control"
+                  autocomplete="organization"
+                  aria-describedby="contact-company-hint contact-company-error">
+                <span id="contact-company-hint" class="field__hint">Optional</span>
+                <p id="contact-company-error" class="field__error" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="contact-service">
+                  Primary area of interest <span class="field__required" aria-hidden="true">*</span>
+                </label>
+                <select
+                  id="contact-service"
+                  name="service"
+                  class="field__control"
+                  aria-required="true"
+                  aria-describedby="contact-service-error">
+                  <option value="">Select a capability…</option>
+                  <option value="cloud">Cloud &amp; Data Platforms</option>
+                  <option value="engineering">Product Engineering</option>
+                  <option value="strategy">Strategy &amp; Inclusive UX</option>
+                  <option value="accessibility">WCAG 2.1 AA Accessibility Audit</option>
+                  <option value="other">General Inquiry / RFP</option>
+                </select>
+                <p id="contact-service-error" class="field__error" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <fieldset class="fieldset" id="timeline-group" aria-required="true" aria-describedby="timeline-group-error">
+              <legend class="fieldset__legend">
+                Estimated timeline <span class="field__required" aria-hidden="true">*</span>
+              </legend>
+              <div class="radio-group">
+                <label class="radio-option">
+                  <input id="timeline-immediate" type="radio" name="timeline" value="immediate">
+                  <span>Within 30 days</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="timeline" value="quarter">
+                  <span>1&ndash;3 months</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="timeline" value="planning">
+                  <span>3+ months / Planning</span>
+                </label>
+              </div>
+              <p id="timeline-group-error" class="field__error" style="margin-top: var(--space-2);" role="alert" hidden></p>
+            </fieldset>
+
+            <div class="field">
+              <label class="field__label" for="contact-message">
+                Project summary <span class="field__required" aria-hidden="true">*</span>
+              </label>
+              <span id="contact-message-hint" class="field__hint">Share key objectives, target audience, or existing system constraints (minimum 20 characters).</span>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="field__control"
+                maxlength="1200"
+                aria-required="true"
+                aria-describedby="contact-message-hint message-counter contact-message-error"></textarea>
+              <div class="field__meta-row">
+                <p id="contact-message-error" class="field__error" role="alert" hidden></p>
+                <span id="message-counter" class="char-counter" aria-live="off">0 / 1200 characters</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="checkbox-field">
+                <input
+                  id="contact-consent"
+                  name="consent"
+                  type="checkbox"
+                  aria-required="true"
+                  aria-describedby="contact-consent-error">
+                <span>I agree that Northbridge Digital may review these details and respond to my inquiry. <span class="field__required" aria-hidden="true">*</span></span>
+              </label>
+              <p id="contact-consent-error" class="field__error" role="alert" hidden></p>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn--primary">Send inquiry</button>
+              <p class="demo-note">Client-side demo: form validation and confirmation run locally in your browser without transmitting data to an external server.</p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="info-card" aria-label="Direct contact information and offices">
+          <div class="stack-sm">
+            <h2 style="font-size: var(--text-xl);">Direct channels</h2>
+            <p class="card__text">Prefer email or phone? Reach our partner desk directly during local business hours.</p>
+          </div>
+
+          <dl class="info-list">
+            <div>
+              <dt>New engagements</dt>
+              <dd><a href="mailto:hello@northbridgedigital.example">hello@northbridgedigital.example</a></dd>
+            </div>
+            <div>
+              <dt>Media &amp; speaking</dt>
+              <dd><a href="mailto:press@northbridgedigital.example">press@northbridgedigital.example</a></dd>
+            </div>
+            <div>
+              <dt>Advisory desk</dt>
+              <dd>+1 (312) 555-0194</dd>
+            </div>
+            <div>
+              <dt>Typical response</dt>
+              <dd>Within 1 business day (Mon&ndash;Fri)</dd>
+            </div>
+          </dl>
+
+          <div class="stack-sm">
+            <h3 style="font-size: var(--text-base);">Our studios</h3>
+            <div class="office-card">
+              <h4 style="font-size: var(--text-sm);">Chicago &mdash; Headquarters</h4>
+              <p class="field__hint">210 N Carpenter St, Suite 600<br>Chicago, IL 60607</p>
+            </div>
+            <div class="office-card">
+              <h4 style="font-size: var(--text-sm);">Toronto</h4>
+              <p class="field__hint">180 King St W, Floor 9<br>Toronto, ON M5V 1H5</p>
+            </div>
+            <div class="office-card">
+              <h4 style="font-size: var(--text-sm);">London</h4>
+              <p class="field__hint">40 Gracechurch St, Floor 4<br>London EC3V 0BT</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Compact Pre-Engagement FAQ Accordion -->
+    <section class="section section--surface" aria-labelledby="contact-faq-heading">
+      <div class="container container--narrow">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Before You Reach Out</span>
+          <h2 id="contact-faq-heading">Quick answers</h2>
+        </div>
+
+        <div class="accordion" id="contact-faq" data-accordion>
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button type="button" class="accordion__trigger" id="cfaq-btn-1" aria-expanded="false" aria-controls="cfaq-panel-1">
+                <span>Can we sign a mutual NDA before sharing architecture details?</span>
+                <span class="accordion__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="cfaq-panel-1" role="region" aria-labelledby="cfaq-btn-1">
+              <div class="accordion__panel-inner">
+                <p class="accordion__content">Absolutely. Mention it in your project summary and we will send our standard mutual NDA—or review yours—prior to the technical discovery session.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button type="button" class="accordion__trigger" id="cfaq-btn-2" aria-expanded="false" aria-controls="cfaq-panel-2">
+                <span>Do you respond to formal enterprise RFPs?</span>
+                <span class="accordion__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="cfaq-panel-2" role="region" aria-labelledby="cfaq-btn-2">
+              <div class="accordion__panel-inner">
+                <p class="accordion__content">Yes. Select “General Inquiry / RFP” above and share your submission deadline and primary contact. Our delivery partners review every RFP directly rather than handing it off to a generic sales queue.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button type="button" class="accordion__trigger" id="cfaq-btn-3" aria-expanded="false" aria-controls="cfaq-panel-3">
+                <span>What happens on the initial 30-minute discovery call?</span>
+                <span class="accordion__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="cfaq-panel-3" role="region" aria-labelledby="cfaq-btn-3">
+              <div class="accordion__panel-inner">
+                <p class="accordion__content">You will speak with a principal architect or partner to clarify goals, technical constraints, and timeline fit. There is no slide deck pitch—just a candid conversation about pragmatic next steps.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="stack-sm">
+          <a class="brand" href="index.html" aria-label="Northbridge Digital Home">
+            <svg class="brand__mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="8" fill="#13253D"/>
+              <path d="M9 26V10H13.6L22.4 20.6V10H27V26H22.4L13.6 15.4V26H9Z" fill="#FFFFFF"/>
+              <rect x="9" y="27.5" width="18" height="2.5" rx="1.25" fill="#F0A15E"/>
+            </svg>
+            <span class="brand__name">
+              <span>Northbridge</span>
+              <span class="brand__sub">Digital Systems</span>
+            </span>
+          </a>
+          <p class="card__text" style="color: var(--color-ink-inverse-muted);">Enterprise software engineering, resilient cloud architecture, and accessible digital product strategy across North America and Europe.</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Company</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Capabilities</h2>
+          <ul class="footer-links">
+            <li><a href="services.html#cloud">Cloud &amp; Data Platforms</a></li>
+            <li><a href="services.html#engineering">Product Engineering</a></li>
+            <li><a href="services.html#strategy">Strategy &amp; Inclusive UX</a></li>
+            <li><a href="services.html#faq">Frequently asked questions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Quarterly briefings</h2>
+          <p style="font-size: var(--text-sm); color: var(--color-ink-inverse-muted);">Short architectural notes on resilient systems and inclusive UX. No noise.</p>
+          <form class="newsletter-form" data-newsletter-form novalidate>
+            <label class="sr-only" for="newsletter-email-contact">Work email address</label>
+            <div class="newsletter-form__row">
+              <input id="newsletter-email-contact" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+              <button type="submit" class="btn btn--accent btn--sm">Subscribe</button>
+            </div>
+            <p class="newsletter-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Northbridge Digital Systems. Demo corporate portal.</p>
+        <ul class="footer-bottom__links">
+          <li><a href="services.html#faq">Accessibility statement</a></li>
+          <li><a href="contact.html">Privacy notice</a></li>
+          <li><a href="contact.html">Chicago &middot; Toronto &middot; London</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
